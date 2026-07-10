@@ -18,6 +18,7 @@ function addtask() {
         li.classList.toggle("completed");
     });
 
+    console.log("Task added:");
     const deleteButton = document.createElement("button");
     deleteButton.textContent = "Delete";
     deleteButton.className = "delete-btn";
